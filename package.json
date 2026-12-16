@@ -1,0 +1,13 @@
+{
+  "name": "animex-web",
+  "version": "1.0.0",
+  "description": "Standalone YouTube-themed local web app powered by AnimeX live endpoints",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "devalue": "^5.1.1",
+    "hls.js": "^1.5.18"
+  }
+}
